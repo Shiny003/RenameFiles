@@ -1,0 +1,14 @@
+C:\Users\utpow\OneDrive\Documents\RenameFiles\bin\Debug\net8.0\RenameFiles.exe
+C:\Users\utpow\OneDrive\Documents\RenameFiles\bin\Debug\net8.0\RenameFiles.deps.json
+C:\Users\utpow\OneDrive\Documents\RenameFiles\bin\Debug\net8.0\RenameFiles.runtimeconfig.json
+C:\Users\utpow\OneDrive\Documents\RenameFiles\bin\Debug\net8.0\RenameFiles.dll
+C:\Users\utpow\OneDrive\Documents\RenameFiles\bin\Debug\net8.0\RenameFiles.pdb
+C:\Users\utpow\OneDrive\Documents\RenameFiles\obj\Debug\net8.0\RenameFiles.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\utpow\OneDrive\Documents\RenameFiles\obj\Debug\net8.0\RenameFiles.AssemblyInfoInputs.cache
+C:\Users\utpow\OneDrive\Documents\RenameFiles\obj\Debug\net8.0\RenameFiles.AssemblyInfo.cs
+C:\Users\utpow\OneDrive\Documents\RenameFiles\obj\Debug\net8.0\RenameFiles.csproj.CoreCompileInputs.cache
+C:\Users\utpow\OneDrive\Documents\RenameFiles\obj\Debug\net8.0\RenameFiles.dll
+C:\Users\utpow\OneDrive\Documents\RenameFiles\obj\Debug\net8.0\refint\RenameFiles.dll
+C:\Users\utpow\OneDrive\Documents\RenameFiles\obj\Debug\net8.0\RenameFiles.pdb
+C:\Users\utpow\OneDrive\Documents\RenameFiles\obj\Debug\net8.0\RenameFiles.genruntimeconfig.cache
+C:\Users\utpow\OneDrive\Documents\RenameFiles\obj\Debug\net8.0\ref\RenameFiles.dll
